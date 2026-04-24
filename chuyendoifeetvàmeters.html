@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <script>
+            function feetToMeter(feet) {
+                return 0.305 * feet;
+            }
+            function meterToFeet(meter) {
+                return 3.279 * meter;
+            }
+            let inputfeet = +prompt("Nhập số feet");
+            let inputmeter = +prompt("nhập só meter");
+            if (!isNaN(inputfeet)) {
+                let m = feetToMeter(inputfeet);
+                document.write(
+                    inputfeet + "feet" + " = " + m + "meter" + "<br>",
+                );
+            } else {
+                document.write("Vui lòng nhập số hợp lệ");
+            }
+            if (!isNaN(inputmeter)) {
+                let f = meterToFeet(inputmeter);
+                document.write(inputmeter + "meter" + " = " + f + "feet");
+            } else {
+                document.write("Vui lòng nhập số hợp lệ");
+            }
+        </script>
+    </body>
+</html>
